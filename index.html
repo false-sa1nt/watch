@@ -9,6 +9,7 @@
 <body>
     
 <div id="clock">--:--:--</div>
+<div id="date">--/--/----</div>
 
 <script>
     const clock = document.getElementById("clock");
@@ -20,6 +21,13 @@
 
     updateClock()
     setInterval(updateClock, 1000);
+    const date = document.getElementById("date");
+    function updateDate () {
+        date.textContent = new Date().toLocaleDateString();
+    }
+
+    updateDate();
+    setInterval(updateDate, 1000);
 </script>
 
 </body>
